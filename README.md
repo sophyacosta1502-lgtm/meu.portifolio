@@ -1,24 +1,45 @@
-# Meu Portfólio — Sophya Costa
 
-Oi! Seja bem-vindo(a) ao meu portfólio!
+# Portfólio | Sophya Costa
 
-Sou estudante de programação Front-end e faço parte do Programa Trilhas. Estou aprendendo e desenvolvendo meus conhecimentos em tecnologia, criando projetos e descobrindo novas possibilidades na programação.
+## Apresentação
 
-## O que estou aprendendo?
+Sou estudante de Desenvolvimento Front-end e participante do Programa Trilhas. Tenho interesse em tecnologia e desenvolvimento web, buscando aprimorar meus conhecimentos por meio de estudos e projetos práticos.
+
+Este repositório reúne trabalhos desenvolvidos ao longo da minha formação, demonstrando minha evolução e aplicação dos conhecimentos adquiridos.
+
+## Tecnologias
 
 - HTML5
 - CSS3
 - JavaScript
 - Git e GitHub
 
-## Um dos meus projetos
+## Projetos
 
-**Formulário de Inscrição — Programa Trilhas**
+### 1. Formulário de Inscrição — Programa Trilhas
 
-Esse projeto foi desenvolvido em dupla durante o Desafio 2 do Programa Trilhas. Nele, trabalhamos com HTML, CSS e JavaScript para criar um formulário com validação.
+Projeto desenvolvido durante o Programa Trilhas, com foco na criação de um formulário de inscrição, validação de dados e organização da interface.
 
-[Ver projeto no GitHub](https://github.com/Claudeane001/Desafio-Formul-rio-com-Valida-o)
+- **Tecnologias:** HTML5, CSS3 e JavaScript.
+- **Repositório:** [Acessar projeto](https://github.com/Claudeane001/Desafio-Formul-rio-com-Valida-o)
 
-## Meu portfólio online
+### 2. Herói das Chamas
 
-[Acesse meu portfólio](https://sophyacosta1502-lgtm.github.io/meu.portifolio/)
+Jogo interativo desenvolvido com HTML5 e CSS3, no qual o usuário explora diferentes ambientes e acompanha uma missão de resgate.
+
+- **Tecnologias:** HTML5 e CSS3.
+- **Acesso:** [Jogar Herói das Chamas](https://sophyacosta1502-lgtm.github.io/meu.portifolio/heroi-das-chamas/)
+
+## 🌐 Portfólio online
+
+Para conhecer melhor meus projetos e minha trajetória na programação, acesse:
+
+[**Visualizar portfólio**](https://sophyacosta1502-lgtm.github.io/meu.portifolio/)
+
+## Contato e perfil
+
+- **GitHub:** [sophyacosta1502-lgtm](https://github.com/sophyacosta1502-lgtm)
+
+---
+
+Desenvolvido por Sophya Costa.
