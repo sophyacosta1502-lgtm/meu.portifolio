@@ -1,100 +1,181 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Portfólio | Sophya Costa</title>
+    <meta name="description" content="Portfólio de Sophya Costa, estudante de programação Front-end.">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>Portfólio | Sophya Costa</title>
 
-<link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <main>
 
-<header class="inicio">
-<img src="image.png" alt="Foto de Sophya Costa">
+    <header class="inicio">
 
-<h1>Sophya Costa ♡</h1>
+        <img src="image.png" alt="Foto de Sophya Costa">
 
-<p class="subtitulo">
-    Desenvolvedora Front-end em formação
-</p>
+        <h1>Sophya Costa ♡</h1>
 
-<nav>
-    <button type="button" data-secao="sobre">
-        🌷 Sobre mim
-    </button>
+        <p class="subtitulo">
+            Desenvolvedora Front-end em formação
+        </p>
 
-    <button type="button" data-secao="projetos">
-        ✧ Meus projetos
-    </button>
+        <p class="apresentacao">
+            Oi! Me chamo Sophya e sou estudante de programação Front-end.
+            Tenho interesse em ampliar a minha independência na programação
+            e em desenvolver projetos organizados e simples para facilitar
+            no dia a dia.
+        </p>
 
-    <button type="button" data-secao="certificados">
-        🎓 Certificados
-    </button>
-</nav>
-</header>
+        <nav>
+            <button type="button" data-secao="sobre">
+                🌷 Sobre mim
+            </button>
 
-<section id="sobre" hidden>
-<h2>🌸 Sobre mim</h2>
+            <button type="button" data-secao="projetos">
+                ✧ Meus projetos
+            </button>
 
-<p>
-    Estou aprendendo HTML e CSS e em breve estarei
-    desenvolvendo meus primeiros projetos!
-</p>
-</section>
+            <button type="button" data-secao="habilidades">
+                💻 Habilidades
+            </button>
 
-<section id="projetos" hidden>
-<h2>✨ Meus projetos</h2>
+            <button type="button" data-secao="certificados">
+                🎓 Certificados
+            </button>
+        </nav>
 
-<p>
-    Em breve, vou compartilhar meus projetos aqui!
-</p>
-</section>
+    </header>
 
-<section id="certificados" hidden>
-<h2>🎓 Meus certificados</h2>
+    <section id="sobre" hidden>
 
-<p>
-    Em breve, vou compartilhar meus certificados aqui!
-</p>
-</section>
+        <h2>🌸 Sobre mim</h2>
 
-<footer>
-Feito por Sophya ♡
-</footer>
+        <p>
+            Sou estudante de programação Front-end e estou construindo
+            minha trajetória na área de tecnologia. Busco desenvolver
+            minhas habilidades por meio de estudos e experiências
+            práticas, transformando conhecimentos em projetos.
+        </p>
+
+        <p>
+            Atualmente, participo do Programa Trilhas, onde tenho
+            a oportunidade de aprender e aplicar conhecimentos
+            relacionados ao desenvolvimento web.
+        </p>
+
+    </section>
+
+    <section id="projetos" hidden>
+
+        <h2>✨ Meu projeto</h2>
+
+        <article class="projeto">
+
+            <h3>Formulário de Inscrição — Programa Trilhas</h3>
+
+            <p>
+                Projeto desenvolvido durante o Programa Trilhas,
+                com o objetivo de construir um formulário de inscrição
+                com validação de dados e uma interface organizada.
+            </p>
+
+            <p>
+                <strong>Tecnologias utilizadas:</strong>
+                HTML5, CSS3 e JavaScript.
+            </p>
+
+            <a href="https://github.com/Claudeane001/Desafio-Formul-rio-com-Valida-o"
+               target="_blank"
+               rel="noopener noreferrer">
+                Ver projeto no GitHub
+            </a>
+
+        </article>
+
+    </section>
+
+    <section id="habilidades" hidden>
+
+        <h2>💻 Habilidades e tecnologias</h2>
+
+        <ul>
+            <li>HTML5 — estruturação de páginas web</li>
+            <li>CSS3 — estilização e organização visual</li>
+            <li>JavaScript — lógica e interatividade</li>
+            <li>Git e GitHub — versionamento de projetos</li>
+            <li>VS Code — ambiente de desenvolvimento</li>
+        </ul>
+
+    </section>
+
+    <section id="certificados" hidden>
+
+        <h2>🎓 Certificados e formação</h2>
+
+        <p>
+            Espaço destinado à apresentação dos cursos,
+            certificados e experiências de aprendizagem
+            relacionados à minha formação em tecnologia.
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>Desenvolvido por Sophya Costa ♡</p>
+
+        <p>
+            <a href="https://github.com/sophyacosta1502-lgtm"
+               target="_blank"
+               rel="noopener noreferrer">
+                Meu GitHub
+            </a>
+        </p>
+
+    </footer>
 
 </main>
 
 <script>
+
 const botoes = document.querySelectorAll("nav button");
 const secoes = document.querySelectorAll("main section");
 
 botoes.forEach(botao => {
-botao.addEventListener("click", () => {
-    const id = botao.dataset.secao;
-    const secaoSelecionada = document.getElementById(id);
-    const jaEstaAberta = !secaoSelecionada.hidden;
 
-    secoes.forEach(secao => {
-        secao.hidden = true;
+    botao.addEventListener("click", () => {
+
+        const id = botao.dataset.secao;
+        const secaoSelecionada = document.getElementById(id);
+        const jaEstaAberta = !secaoSelecionada.hidden;
+
+        secoes.forEach(secao => {
+            secao.hidden = true;
+        });
+
+        botoes.forEach(item => {
+            item.classList.remove("ativo");
+        });
+
+        if (!jaEstaAberta) {
+            secaoSelecionada.hidden = false;
+            botao.classList.add("ativo");
+        }
+
     });
 
-    botoes.forEach(item => {
-        item.classList.remove("ativo");
-    });
+});
 
-    if (!jaEstaAberta) {
-        secaoSelecionada.hidden = false;
-        botao.classList.add("ativo");
-    }
-});
-});
 </script>
 
 </body>

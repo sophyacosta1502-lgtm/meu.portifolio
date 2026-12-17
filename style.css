@@ -286,3 +286,42 @@ footer {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* ORGANIZAÇÃO DOS CONTEÚDOS */
+section ul {
+    padding-left: 22px;
+    margin: 12px 0 0;
+}
+
+section li {
+    color: var(--texto);
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* DESTAQUE DO PROJETO */
+#projetos a,
+section a {
+    color: var(--vinho);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+#projetos a:hover,
+section a:hover {
+    color: var(--vinho-escuro);
+    text-decoration: underline;
+}
+
+/* ESPAÇAMENTO ENTRE INFORMAÇÕES */
+section p + p {
+    margin-top: 12px;
+}
+
+/* MELHOR LEITURA EM TELAS PEQUENAS */
+@media (max-width: 600px) {
+    section li {
+        font-size: 13px;
+    }
+}
